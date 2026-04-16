@@ -1,0 +1,278 @@
+:root {
+  --bg: #f4f7fb;
+  --panel: #ffffff;
+  --text: #1f2937;
+  --muted: #5b6472;
+  --line: #d8e0eb;
+  --accent: #244a7c;
+  --accent-soft: #e8f0fc;
+  --error: #b42318;
+  --error-bg: #fff2f0;
+  --success: #146c2e;
+  --success-bg: #eefbf1;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #edf3fb 0%, #f8fbff 100%);
+  color: var(--text);
+}
+
+.page-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 18px;
+  align-items: stretch;
+  margin-bottom: 20px;
+}
+
+.hero, .form-section {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(22, 43, 74, 0.08);
+}
+
+.hero {
+  padding: 22px;
+}
+
+.hero h1 {
+  margin: 6px 0 10px;
+  font-size: 2rem;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--accent);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.82rem;
+}
+
+.hero-copy, .hero-card p, .prompt, .form-status, .review-output {
+  color: var(--muted);
+}
+
+.hero-card {
+  background: var(--accent-soft);
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #cfe0ff;
+}
+
+.form-section {
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.form-section h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: 1.25rem;
+}
+
+.grid {
+  display: grid;
+  gap: 16px;
+}
+
+.two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label, legend {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+input, select, textarea {
+  width: 100%;
+  border: 1px solid #bfc9d8;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-size: 1rem;
+  background: #fff;
+}
+
+textarea { resize: vertical; min-height: 110px; }
+input:focus, select:focus, textarea:focus {
+  outline: 3px solid rgba(36, 74, 124, 0.14);
+  border-color: var(--accent);
+}
+
+.prompt {
+  min-height: 20px;
+  font-size: 0.87rem;
+  margin-top: 6px;
+}
+
+.message {
+  min-height: 22px;
+  margin-top: 5px;
+  padding: 3px 0;
+  color: var(--error);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.error-field {
+  border-color: var(--error);
+  background: var(--error-bg);
+}
+
+.valid-field {
+  border-color: var(--success);
+  background: var(--success-bg);
+}
+
+.req {
+  color: var(--error);
+}
+
+.dob-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dob-wrap input {
+  text-align: center;
+}
+
+.dob-wrap span {
+  font-weight: 700;
+}
+
+.checkbox-group, .radio-group {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  gap: 8px;
+}
+
+.checkbox-group label, .radio-group label {
+  font-weight: 400;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.checkbox-group input, .radio-group input {
+  width: auto;
+}
+
+.slider-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.slider-row input[type="range"] {
+  padding: 0;
+}
+
+.slider-value {
+  min-width: 160px;
+  text-align: center;
+  background: var(--accent-soft);
+  border: 1px solid #cfe0ff;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-size: 0.97rem;
+  font-weight: 700;
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+#reviewButton {
+  background: #5b6472;
+}
+
+#submitButton {
+  background: var(--success);
+}
+
+.hidden {
+  display: none;
+}
+
+.form-status {
+  min-height: 24px;
+  margin-top: 14px;
+  font-weight: 700;
+}
+
+.review-output {
+  min-height: 80px;
+  border: 1px dashed #b7c3d5;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fbfdff;
+}
+
+.review-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.review-table th, .review-table td {
+  border: 1px solid var(--line);
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.review-table th {
+  width: 28%;
+  background: #f1f5fb;
+}
+
+@media (max-width: 860px) {
+  .hero, .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .slider-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
